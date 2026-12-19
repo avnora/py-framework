@@ -5,6 +5,7 @@ from urllib.parse import urlparse, parse_qs
 from typing import Any, Callable
 from .router import Router
 from .validator import ValidationError
+from .database import Database
 
 
 class Application:
@@ -13,6 +14,7 @@ class Application:
     def __init__(self, config: dict[str, Any] | None = None) -> None:
         self.config = config or {}
         self.router = Router()
+        self.db = Database(self.config.get("db_path", ":memory:"))
         self._container: dict[str, Callable[["Application"], Any]] = {}
         Application.app = self
 
