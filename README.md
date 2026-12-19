@@ -1,11 +1,11 @@
-<div align="center" style="margin: 48px 0 32px; padding: 48px 0 40px;">
+<div align="center" style="margin: 24px 0 72px; padding: 0 0 40px;">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
     <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
   </picture>
 </div>
 
-# About AvnoraPy
+<h2>About AvnoraPy</h2>
 
 > **Note:** This repository contains the core code of the AvnoraPy framework. If you want to build an application using AvnoraPy, start with the [Quick Start](#quick-start).
 
